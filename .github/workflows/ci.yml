@@ -18,4 +18,4 @@ jobs:
       contents: read # To clone the repo.
 
     name: QA
-    uses: ./.github/workflows/reusable-qa-checks.yml
+    uses: $/.github/workflows/reusable-qa-checks.yml

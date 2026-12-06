@@ -17,4 +17,4 @@ jobs:
     if: ${{ github.event.repository.fork == false }}
 
     name: QA
-    uses: ./.github/workflows/reusable-qa-checks.yml
+    uses: $/.github/workflows/reusable-qa-checks.yml
